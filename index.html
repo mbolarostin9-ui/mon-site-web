@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MON SITE WEB</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">ROSTIN<span>.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">A propos</a></li>
+                <li><a href="#compentences">Compentences</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="Accueil" class="hero">
+        <div class="hero-content">
+            <p class="welcome">BIENVENUE MON SITE WEB</p>
+
+            <h1>Je suis <span>MBOLA ROSTIN</span></h1>
+
+            <h2>Développeur web</h2>
+
+            <p>je suis passionné numerique, dev web et analys de donnée</p>
+
+            <a href="https://mbolarostin9-ui.github.io/dashboard-toekarena/" 
+            class="btn" target="_blank">
+            voir mon projets</a>
+        </div>
+    </section>
+
+    <section id="apropos" class="section">
+        <h2>A propos de moi </h2>
+        <P>je suis MBOLA Rostin, passionné par l'informatique,
+            les nouvelle technologies et
+            le numerique.
+            Je développe progressivement mes compétenences en HTML, CSS, JAVASCRIPT,...
+        </P>
+    </section>
+    <section id="Compentences" class="section">
+        <h2>Mes Compentences</h2>
+        <div class="cards">
+            <h3>HTML</h3>
+            <P>Création de pages web</P>
+        </div>
+
+        <div class="cards">
+            <h3>CSS</h3>
+            <p>
+                mise en forme et disign web.
+            </p>
+        </div>
+
+        <div class="cards">
+            <h3>Data Analysis</h3>
+            <p>
+                Initiation à l'analyse des données.
+            </p>
+        </div>
+
+        <div class="cards">
+            <h3>Collecte de donnée</h3>
+            <p>Initiation aux outils numérique de collecte.</p>
+        </div>
+    </section>
+
+    <section id="projets" class="section">
+        <h2>Mes projets</h2>
+        <div class="cards">
+            <h3>dashboard toekarena</h3>
+            <p>
+                Tableau de bord sur l'économie de Madagascar.
+            </p>
+            <a href="https://mbolarostin9-ui.github.io/dashboard-toekarena/"
+            class="btn" target="_blank">
+            voir le projets
+        </a>
+        </div>
+    </section>
+
+    <section id="Contact" class="contact">
+        <h2>contactez moi</h2>
+       <p>
+        vous avez une remarque ou une question ou une projets?<br>
+        envoyez-moi une message!
+       </p>
+       <div class="contact-box">
+
+        <form
+         action="https://formsubmit.co/mbolarostin@gmail.com" method="POST" class="form">
+            <input type="hidden" name="_subject"
+            value="nouveau message depuis mon site web">
+            <input type="text" id="nom" name="nom"
+            placeholder="Votre nom" required>
+            <input type="email" name="email" 
+            placeholder="Votre adresse email" required>
+            <textarea name="message" id="message" placeholder="Votre message...." rows="5" required></textarea>
+            <button type="submit" class="btn email-btn">
+                Envoyer par Email
+            </button>
+        </form>
+        <button type="button" class="btn whatsapp-btn" onclick="envoyerwhatsApp()">
+            Envoyer par whatsApp
+        </button>
+       </div>
+    </section>
+
+    <footer>
+        <p>® 2026 MBOLA ROSTIN - Tous droits réservés.®</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
